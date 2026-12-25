@@ -1,7 +1,5 @@
 # dst210-rs
 
-<p align="center"><img src="assets/logo_source.png" alt="White Fox logo" width="360"></p>
-
 Open-source replacement firmware for the **FNIRSI DST-210**, the handheld 3-in-1 multimeter, oscilloscope and
 signal generator. Written in Rust from scratch.
 
