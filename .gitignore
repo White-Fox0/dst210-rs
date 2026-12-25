@@ -1,0 +1,7 @@
+/target
+/fw/target
+# Screens rendered by the simulator (chosen ones are in docs/screenshots)
+/sim/*.png
+# Images and emulator output
+*.bin
+__pycache__/

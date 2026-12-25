@@ -1,0 +1,27 @@
+[package]
+name = "dst210-fw"
+version = "1.0.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+
+[workspace]
+
+[dependencies]
+cortex-m = { version = "0.7", features = ["critical-section-single-core"] }
+cortex-m-rt = { version = "0.7", features = ["set-vtor"] }
+dst-core = { path = "../core" }
+embedded-graphics = "0.8"
+stm32-usbd = "0.7"
+usb-device = "0.3"
+
+[[bin]]
+name = "dst210-fw"
+test = false
+bench = false
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+debug = true
+panic = "abort"
